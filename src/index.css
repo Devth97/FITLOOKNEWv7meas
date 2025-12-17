@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f9f8f6;
+  --color-brand-100: #f0ede8;
+  --color-brand-200: #e0d8cf;
+  --color-brand-300: #cbbdb0;
+  --color-brand-400: #b69e8f;
+  --color-brand-500: #a38472;
+  --color-brand-600: #8c6b5a;
+  --color-brand-700: #755648;
+  --color-brand-800: #63493e;
+  --color-brand-900: #523e37;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Merriweather', Georgia, serif;
+}
